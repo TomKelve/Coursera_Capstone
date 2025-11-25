@@ -1,0 +1,34 @@
+# General
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+.env
+.venv
+.envrc
+.DS_Store
+
+# Python
+*.egg-info/
+.eggs/
+*.log
+
+# Flutter/Dart
+.build/
+.dart_tool/
+.packages
+pubspec.lock
+coverage/
+build/
+flutter_*.png
+*.lock
+
+# Jupyter outputs
+*.csv
+*.tsv
+*.h5
+*.pkl
+*.onnx
+
+# VSCode
+.vscode/
+
